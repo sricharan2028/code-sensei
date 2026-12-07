@@ -1,16 +1,22 @@
-# React + Vite
+# 🧙‍♂️ Code Sensei – AI Code Review Companion
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Code Sensei is a React-based web application powered by Google's Gemini API that analyzes code in real time for bugs, performance bottlenecks, security flaws, and readability improvements.
 
-Currently, two official plugins are available:
+🔗 **Live Demo:** https://code-sensei-q3y7.vercel.app/
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
+- **Real-Time AI Code Review:** Instant feedback and refactored code powered by the Gemini API.
+- **5 Review Modes:** Comprehensive, Bug Hunt, Performance, Security, and Readability.
+- **Multi-Language Support:** JavaScript, Python, C++, and Java with preloaded sample snippets.
+- **Developer-First UI:** Dark-mode workspace with a line-numbered code editor and one-click copy.
 
-## React Compiler
+## Tech Stack
+- **Frontend:** React.js, Vite, JavaScript, CSS, Lucide Icons
+- **AI Integration:** Google Gemini API
+- **Deployment:** Vercel
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Run Locally
+1. Clone the repository:
+   ```bash
+   git clone [https://github.com/sricharan2028/code-sensei.git](https://github.com/sricharan2028/code-sensei.git)
+   cd code-sensei
